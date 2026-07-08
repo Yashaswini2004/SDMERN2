@@ -1,4 +1,5 @@
 import ItemForm from "./components/ItemForm";
+import ItemList from "./components/ItemList";
 
 function App()
 {
@@ -6,6 +7,7 @@ function App()
     <div>
       <h1>Digi Shop</h1>
       <ItemForm/>
+      <ItemList/>
     </div>
   )
 }
